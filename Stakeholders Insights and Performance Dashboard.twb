@@ -1,0 +1,3078 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20243.24.1010.1014                               -->
+<workbook original-version='18.1' source-build='2024.3.0 (20243.24.1010.1014)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <BasicButtonObject />
+    <BasicButtonObjectTextSupport />
+    <DashboardExportButton />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Finance Sheet (Finance record)' inline='true' name='federated.1d1ydj41y2xz1y186krr0183ez7w' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Finance record' name='excel-direct.0oh1wnv0ipz6cg15p4kvy1jmlcrz'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='D:/Sanika/Data Analysis Project/Finance record.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.0oh1wnv0ipz6cg15p4kvy1jmlcrz' name='Finance Sheet' table='[&apos;Finance Sheet$&apos;]' type='table'>
+          <columns gridOrigin='A1:R10000:no:A1:R10000:0' header='yes' outcome='6'>
+            <column datatype='real' name='ID' ordinal='0' />
+            <column datatype='string' name='Stakeholder' ordinal='1' />
+            <column datatype='string' name='Insurer' ordinal='2' />
+            <column datatype='real' name='Value Created' ordinal='3' />
+            <column datatype='string' name='Sahreholding pattern' ordinal='4' />
+            <column datatype='string' name='City' ordinal='5' />
+            <column datatype='string' name='Brokers' ordinal='6' />
+            <column datatype='string' name='Premium' ordinal='7' />
+            <column datatype='date' name='Date' ordinal='8' />
+            <column datatype='string' name='Premium 1' ordinal='9' />
+            <column datatype='string' name='Profitability' ordinal='10' />
+            <column datatype='string' name='Cost ratio' ordinal='11' />
+            <column datatype='string' name='Assets under management' ordinal='12' />
+            <column datatype='string' name='Educational qualifications' ordinal='13' />
+            <column datatype='string' name='People' ordinal='14' />
+            <column datatype='string' name='Policy tenuer' ordinal='15' />
+            <column datatype='string' name='Gender' ordinal='16' />
+            <column datatype='real' name='Age' ordinal='17' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Finance Sheet]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:R10000:no:A1:R10000:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ID</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[ID]</local-name>
+            <parent-name>[Finance Sheet]</parent-name>
+            <remote-alias>ID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Stakeholder</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Stakeholder]</local-name>
+            <parent-name>[Finance Sheet]</parent-name>
+            <remote-alias>Stakeholder</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Insurer</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Insurer]</local-name>
+            <parent-name>[Finance Sheet]</parent-name>
+            <remote-alias>Insurer</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Value Created</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Value Created]</local-name>
+            <parent-name>[Finance Sheet]</parent-name>
+            <remote-alias>Value Created</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Sahreholding pattern</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Sahreholding pattern]</local-name>
+            <parent-name>[Finance Sheet]</parent-name>
+            <remote-alias>Sahreholding pattern</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>City</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[City]</local-name>
+            <parent-name>[Finance Sheet]</parent-name>
+            <remote-alias>City</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Brokers</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Brokers]</local-name>
+            <parent-name>[Finance Sheet]</parent-name>
+            <remote-alias>Brokers</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Premium</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Premium]</local-name>
+            <parent-name>[Finance Sheet]</parent-name>
+            <remote-alias>Premium</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[Date]</local-name>
+            <parent-name>[Finance Sheet]</parent-name>
+            <remote-alias>Date</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Premium 1</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Premium 1]</local-name>
+            <parent-name>[Finance Sheet]</parent-name>
+            <remote-alias>Premium 1</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Profitability</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Profitability]</local-name>
+            <parent-name>[Finance Sheet]</parent-name>
+            <remote-alias>Profitability</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Cost ratio</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Cost ratio]</local-name>
+            <parent-name>[Finance Sheet]</parent-name>
+            <remote-alias>Cost ratio</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Assets under management</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Assets under management]</local-name>
+            <parent-name>[Finance Sheet]</parent-name>
+            <remote-alias>Assets under management</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Educational qualifications</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Educational qualifications]</local-name>
+            <parent-name>[Finance Sheet]</parent-name>
+            <remote-alias>Educational qualifications</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>People</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[People]</local-name>
+            <parent-name>[Finance Sheet]</parent-name>
+            <remote-alias>People</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Policy tenuer</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Policy tenuer]</local-name>
+            <parent-name>[Finance Sheet]</parent-name>
+            <remote-alias>Policy tenuer</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Gender</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Gender]</local-name>
+            <parent-name>[Finance Sheet]</parent-name>
+            <remote-alias>Gender</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Age</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Age]</local-name>
+            <parent-name>[Finance Sheet]</parent-name>
+            <remote-alias>Age</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[Assets under management]' role='dimension' type='nominal' />
+      <column caption='_Zero' datatype='integer' name='[Calculation_1224416202199142400]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='0' />
+      </column>
+      <column caption='Avg_age' datatype='real' name='[Calculation_693554396484038656]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='AVG([Age])' />
+      </column>
+      <column caption='Calculation1' datatype='real' name='[Calculation_693554396486455297]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF [Assets under management]=&quot;Equity&quot; THEN [Value Created]&#13;&#10;ELSE 0&#13;&#10;END' />
+      </column>
+      <column caption='Calculation2' datatype='real' name='[Calculation_693554396488847362]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='MAX([Value Created])' />
+      </column>
+      <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column datatype='string' name='[Cost ratio]' role='dimension' type='nominal' />
+      <column datatype='real' name='[ID]' role='dimension' type='ordinal' />
+      <column datatype='string' name='[Insurer]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Premium 1]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Sahreholding pattern]' role='dimension' type='nominal' />
+      <column caption='Finance Sheet' datatype='table' name='[__tableau_internal_object_id__].[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]' role='measure' type='quantitative' />
+      <column-instance column='[Assets under management]' derivation='None' name='[none:Assets under management:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Cost ratio]' derivation='None' name='[none:Cost ratio:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Insurer]' derivation='None' name='[none:Insurer:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Premium 1]' derivation='None' name='[none:Premium 1:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Sahreholding pattern]' derivation='None' name='[none:Sahreholding pattern:nk]' pivot='key' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/sanik/AppData/Local/Temp/TableauTemp/#TableauTemp_18j8l9b1m9u6241f0tyrb1td3ucb.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='03/03/2025 08:58:13 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>ID</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ID</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Finance Sheet</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>9999</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Stakeholder</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Stakeholder]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Stakeholder</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Finance Sheet</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Insurer</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Insurer]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Insurer</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Finance Sheet</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Value Created</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Value Created]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Value Created</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Finance Sheet</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>9999</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Sahreholding pattern</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Sahreholding pattern]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Sahreholding pattern</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Finance Sheet</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>City</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[City]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>City</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Finance Sheet</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>9</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Brokers</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Brokers]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Brokers</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Finance Sheet</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Premium</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Premium]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Premium</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Finance Sheet</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Date</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Finance Sheet</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>3388</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Premium 1</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Premium 1]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Premium 1</remote-alias>
+              <ordinal>9</ordinal>
+              <family>Finance Sheet</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Profitability</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Profitability]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Profitability</remote-alias>
+              <ordinal>10</ordinal>
+              <family>Finance Sheet</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Cost ratio</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Cost ratio]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Cost ratio</remote-alias>
+              <ordinal>11</ordinal>
+              <family>Finance Sheet</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Assets under management</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Assets under management]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Assets under management</remote-alias>
+              <ordinal>12</ordinal>
+              <family>Finance Sheet</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Educational qualifications</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Educational qualifications]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Educational qualifications</remote-alias>
+              <ordinal>13</ordinal>
+              <family>Finance Sheet</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>People</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[People]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>People</remote-alias>
+              <ordinal>14</ordinal>
+              <family>Finance Sheet</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Policy tenuer</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Policy tenuer]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Policy tenuer</remote-alias>
+              <ordinal>15</ordinal>
+              <family>Finance Sheet</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Gender</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Gender]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Gender</remote-alias>
+              <ordinal>16</ordinal>
+              <family>Finance Sheet</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Age</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Age]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Age</remote-alias>
+              <ordinal>17</ordinal>
+              <family>Finance Sheet</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>45</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' rowDisplayCount='1000' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Premium 1:nk]' palette='blue_10_0' type='palette'>
+            <map to='#2a5783'>
+              <bucket>&quot;Single premium&quot;</bucket>
+            </map>
+            <map to='#6798c1'>
+              <bucket>&quot;Renewal premium&quot;</bucket>
+            </map>
+            <map to='#b9ddf1'>
+              <bucket>&quot;First year premium&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Assets under management:nk]' palette='blue_10_0' type='palette'>
+            <map to='#2a5783'>
+              <bucket>&quot;Equity&quot;</bucket>
+            </map>
+            <map to='#b9ddf1'>
+              <bucket>&quot;Debt&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Sahreholding pattern:nk]' palette='blue_10_0' type='palette'>
+            <map to='#2a5783'>
+              <bucket>&quot;Retail&quot;</bucket>
+            </map>
+            <map to='#5081ae'>
+              <bucket>&quot;Promotors&quot;</bucket>
+            </map>
+            <map to='#7eaed3'>
+              <bucket>&quot;FII&quot;</bucket>
+            </map>
+            <map to='#b9ddf1'>
+              <bucket>&quot;DII&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Cost ratio:nk]' palette='blue_10_0' type='palette'>
+            <map to='#2a5783'>
+              <bucket>&quot;Total cost ratio&quot;</bucket>
+            </map>
+            <map to='#6798c1'>
+              <bucket>&quot;Opex ratio&quot;</bucket>
+            </map>
+            <map to='#b9ddf1'>
+              <bucket>&quot;Commission ratio&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Insurer:nk]' palette='blue_10_0' type='palette'>
+            <map to='#2a5783'>
+              <bucket>&quot;Partner branchaes&quot;</bucket>
+            </map>
+            <map to='#42709e'>
+              <bucket>&quot;Lives cover&quot;</bucket>
+            </map>
+            <map to='#598ab6'>
+              <bucket>&quot;Employee&quot;</bucket>
+            </map>
+            <map to='#75a6cc'>
+              <bucket>&quot;Corporate agent&quot;</bucket>
+            </map>
+            <map to='#94c2e1'>
+              <bucket>&quot;Broker&quot;</bucket>
+            </map>
+            <map to='#b9ddf1'>
+              <bucket>&quot;Bancassurance partners&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Finance Sheet' id='Finance Sheet_013EE8A0200D45F88B84FFB023E6C38F'>
+            <properties context=''>
+              <relation connection='excel-direct.0oh1wnv0ipz6cg15p4kvy1jmlcrz' name='Finance Sheet' table='[&apos;Finance Sheet$&apos;]' type='table'>
+                <columns gridOrigin='A1:R10000:no:A1:R10000:0' header='yes' outcome='6'>
+                  <column datatype='real' name='ID' ordinal='0' />
+                  <column datatype='string' name='Stakeholder' ordinal='1' />
+                  <column datatype='string' name='Insurer' ordinal='2' />
+                  <column datatype='real' name='Value Created' ordinal='3' />
+                  <column datatype='string' name='Sahreholding pattern' ordinal='4' />
+                  <column datatype='string' name='City' ordinal='5' />
+                  <column datatype='string' name='Brokers' ordinal='6' />
+                  <column datatype='string' name='Premium' ordinal='7' />
+                  <column datatype='date' name='Date' ordinal='8' />
+                  <column datatype='string' name='Premium 1' ordinal='9' />
+                  <column datatype='string' name='Profitability' ordinal='10' />
+                  <column datatype='string' name='Cost ratio' ordinal='11' />
+                  <column datatype='string' name='Assets under management' ordinal='12' />
+                  <column datatype='string' name='Educational qualifications' ordinal='13' />
+                  <column datatype='string' name='People' ordinal='14' />
+                  <column datatype='string' name='Policy tenuer' ordinal='15' />
+                  <column datatype='string' name='Gender' ordinal='16' />
+                  <column datatype='real' name='Age' ordinal='17' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <shared-views>
+    <shared-view name='federated.1d1ydj41y2xz1y186krr0183ez7w'>
+      <datasources>
+        <datasource caption='Finance Sheet (Finance record)' name='federated.1d1ydj41y2xz1y186krr0183ez7w' />
+      </datasources>
+      <datasource-dependencies datasource='federated.1d1ydj41y2xz1y186krr0183ez7w'>
+        <column datatype='string' name='[Assets under management]' role='dimension' type='nominal' />
+        <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+        <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+        <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+        <column datatype='string' name='[Premium 1]' role='dimension' type='nominal' />
+        <column datatype='string' name='[Profitability]' role='dimension' type='nominal' />
+        <column datatype='string' name='[Stakeholder]' role='dimension' type='nominal' />
+        <column-instance column='[Date]' derivation='MY' name='[my:Date:ok]' pivot='key' type='ordinal' />
+        <column-instance column='[Assets under management]' derivation='None' name='[none:Assets under management:nk]' pivot='key' type='nominal' />
+        <column-instance column='[City]' derivation='None' name='[none:City:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Premium 1]' derivation='None' name='[none:Premium 1:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Profitability]' derivation='None' name='[none:Profitability:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Stakeholder]' derivation='None' name='[none:Stakeholder:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <filter class='categorical' column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[my:Date:ok]'>
+        <groupfilter function='level-members' level='[my:Date:ok]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+      </filter>
+      <filter class='categorical' column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Assets under management:nk]'>
+        <groupfilter function='level-members' level='[none:Assets under management:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+      </filter>
+      <filter class='categorical' column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:City:nk]'>
+        <groupfilter function='level-members' level='[none:City:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+      </filter>
+      <filter class='categorical' column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Gender:nk]'>
+        <groupfilter function='level-members' level='[none:Gender:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+      </filter>
+      <filter class='categorical' column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Premium 1:nk]'>
+        <groupfilter function='level-members' level='[none:Premium 1:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+      </filter>
+      <filter class='categorical' column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Profitability:nk]'>
+        <groupfilter function='level-members' level='[none:Profitability:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+      </filter>
+      <filter class='categorical' column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]'>
+        <groupfilter function='level-members' level='[none:Stakeholder:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+      </filter>
+    </shared-view>
+  </shared-views>
+  <worksheets>
+    <worksheet name='Assets under Management by Stakeholders'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Arial' fontsize='9'>Assets under Management by Stakeholders</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Finance Sheet (Finance record)' name='federated.1d1ydj41y2xz1y186krr0183ez7w' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1d1ydj41y2xz1y186krr0183ez7w'>
+            <column datatype='string' name='[Assets under management]' role='dimension' type='nominal' />
+            <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Premium 1]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Profitability]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Stakeholder]' role='dimension' type='nominal' />
+            <column-instance column='[Assets under management]' derivation='Count' name='[cnt:Assets under management:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Date]' derivation='MY' name='[my:Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Assets under management]' derivation='None' name='[none:Assets under management:nk]' pivot='key' type='nominal' />
+            <column-instance column='[City]' derivation='None' name='[none:City:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Premium 1]' derivation='None' name='[none:Premium 1:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Profitability]' derivation='None' name='[none:Profitability:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Stakeholder]' derivation='None' name='[none:Stakeholder:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1d1ydj41y2xz1y186krr0183ez7w].[cnt:Assets under management:qk]' shelf='columns' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Profitability:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Premium 1:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[my:Date:ok]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Gender:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Assets under management:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:City:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[cnt:Assets under management:qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]' value='#000000' />
+            <format attr='font-family' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]' value='Arial' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#262d79' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Assets under management:nk]' />
+              <text column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[cnt:Assets under management:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontname='Arial'>&lt;</run>
+                <run bold='true' fontname='Arial'>[federated.1d1ydj41y2xz1y186krr0183ez7w].[cnt:Assets under management:qk]</run>
+                <run bold='true' fontname='Arial'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1d1ydj41y2xz1y186krr0183ez7w].[cnt:Assets under management:qk]</rows>
+        <cols>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]</cols>
+      </table>
+      <simple-id uuid='{6D700734-DD8A-4910-A1EA-CFCE2FE996C2}' />
+    </worksheet>
+    <worksheet name='Average Age of Stakeholders'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Arial' fontsize='9'>Average Age of Stakeholders</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Finance Sheet (Finance record)' name='federated.1d1ydj41y2xz1y186krr0183ez7w' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1d1ydj41y2xz1y186krr0183ez7w'>
+            <column datatype='real' name='[Age]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Assets under management]' role='dimension' type='nominal' />
+            <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Premium 1]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Profitability]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Stakeholder]' role='dimension' type='nominal' />
+            <column-instance column='[Age]' derivation='Avg' name='[avg:Age:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Date]' derivation='MY' name='[my:Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Assets under management]' derivation='None' name='[none:Assets under management:nk]' pivot='key' type='nominal' />
+            <column-instance column='[City]' derivation='None' name='[none:City:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Premium 1]' derivation='None' name='[none:Premium 1:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Profitability]' derivation='None' name='[none:Profitability:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Stakeholder]' derivation='None' name='[none:Stakeholder:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Profitability:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Premium 1:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[my:Date:ok]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Gender:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Assets under management:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:City:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='title'>
+            <format attr='background-color' value='#262d79' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[avg:Age:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontname='Arial' fontsize='18'>&lt;</run>
+                <run bold='true' fontname='Arial' fontsize='18'>[federated.1d1ydj41y2xz1y186krr0183ez7w].[avg:Age:qk]</run>
+                <run bold='true' fontname='Arial' fontsize='18'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+                <format attr='vertical-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{96C0BF5D-525F-4773-B2B0-5FA2DAB28BC5}' />
+    </worksheet>
+    <worksheet name='Cost Ratio vs. Profitability'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Arial' fontsize='9'>Cost Ratio vs. Profitability</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Finance Sheet (Finance record)' name='federated.1d1ydj41y2xz1y186krr0183ez7w' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1d1ydj41y2xz1y186krr0183ez7w'>
+            <column datatype='string' name='[Assets under management]' role='dimension' type='nominal' />
+            <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column datatype='string' name='[Cost ratio]' role='dimension' type='nominal' />
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Premium 1]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Profitability]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Stakeholder]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Value Created]' role='measure' type='quantitative' />
+            <column-instance column='[Date]' derivation='MY' name='[my:Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Assets under management]' derivation='None' name='[none:Assets under management:nk]' pivot='key' type='nominal' />
+            <column-instance column='[City]' derivation='None' name='[none:City:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Cost ratio]' derivation='None' name='[none:Cost ratio:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Premium 1]' derivation='None' name='[none:Premium 1:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Profitability]' derivation='None' name='[none:Profitability:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Stakeholder]' derivation='None' name='[none:Stakeholder:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Value Created]' derivation='Sum' name='[sum:Value Created:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Cost ratio:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Value Created:qk]' shelf='columns' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Profitability:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Premium 1:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[my:Date:ok]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Gender:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Assets under management:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:City:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Value Created:qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Value Created:qk]' value='n#,##0,,,.0B;-#,##0,,,.0B' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Cost ratio:nk]' value='#000000' />
+            <format attr='font-family' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Cost ratio:nk]' value='Arial' />
+            <format attr='font-size' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Cost ratio:nk]' value='9' />
+            <format attr='color' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Profitability:nk]' value='#000000' />
+            <format attr='font-family' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Profitability:nk]' value='Arial' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#262d79' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Cost ratio:nk]' />
+              <text column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Value Created:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontname='Arial'>&lt;</run>
+                <run bold='true' fontname='Arial'>[federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Value Created:qk]</run>
+                <run bold='true' fontname='Arial'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+                <format attr='vertical-align' value='center' />
+              </style-rule>
+              <style-rule element='datalabel'>
+                <format attr='color-mode' value='auto' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Value Created:qk]</rows>
+        <cols>([federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Profitability:nk] / [federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Cost ratio:nk])</cols>
+      </table>
+      <simple-id uuid='{7BA97CA9-F4F4-4B09-B582-7B5732D0E037}' />
+    </worksheet>
+    <worksheet name='Equity Value Created'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Arial' fontsize='9'>Equity Value Created</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Finance Sheet (Finance record)' name='federated.1d1ydj41y2xz1y186krr0183ez7w' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1d1ydj41y2xz1y186krr0183ez7w'>
+            <column datatype='string' name='[Assets under management]' role='dimension' type='nominal' />
+            <column caption='Calculation1' datatype='real' name='[Calculation_693554396486455297]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [Assets under management]=&quot;Equity&quot; THEN [Value Created]&#13;&#10;ELSE 0&#13;&#10;END' />
+            </column>
+            <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Premium 1]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Profitability]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Stakeholder]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Value Created]' role='measure' type='quantitative' />
+            <column-instance column='[Date]' derivation='MY' name='[my:Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Assets under management]' derivation='None' name='[none:Assets under management:nk]' pivot='key' type='nominal' />
+            <column-instance column='[City]' derivation='None' name='[none:City:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Premium 1]' derivation='None' name='[none:Premium 1:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Profitability]' derivation='None' name='[none:Profitability:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Stakeholder]' derivation='None' name='[none:Stakeholder:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_693554396486455297]' derivation='Sum' name='[sum:Calculation_693554396486455297:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Profitability:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Premium 1:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[my:Date:ok]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Gender:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Assets under management:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:City:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Calculation_693554396486455297:qk]' value='n#,##0,,,.0B;-#,##0,,,.0B' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#262d79' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Calculation_693554396486455297:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontname='Arial' fontsize='18'>&lt;</run>
+                <run bold='true' fontname='Arial' fontsize='18'>[federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Calculation_693554396486455297:qk]</run>
+                <run bold='true' fontname='Arial' fontsize='18'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+                <format attr='vertical-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{E1B3789A-A32A-4F46-B6B8-10476448C81E}' />
+    </worksheet>
+    <worksheet name='Filter'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Arial' fontsize='9'>Filter</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Finance Sheet (Finance record)' name='federated.1d1ydj41y2xz1y186krr0183ez7w' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1d1ydj41y2xz1y186krr0183ez7w'>
+            <column datatype='string' name='[Assets under management]' role='dimension' type='nominal' />
+            <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Premium 1]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Profitability]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Stakeholder]' role='dimension' type='nominal' />
+            <column-instance column='[Date]' derivation='MY' name='[my:Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Assets under management]' derivation='None' name='[none:Assets under management:nk]' pivot='key' type='nominal' />
+            <column-instance column='[City]' derivation='None' name='[none:City:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Premium 1]' derivation='None' name='[none:Premium 1:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Profitability]' derivation='None' name='[none:Profitability:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Stakeholder]' derivation='None' name='[none:Stakeholder:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:City:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Assets under management:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Gender:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[my:Date:ok]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Premium 1:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Profitability:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='title'>
+            <format attr='background-color' value='#262d79' />
+          </style-rule>
+          <style-rule element='quick-filter'>
+            <format attr='title' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Premium 1:nk]' value='Premium'>
+              <formatted-text>
+                <run fontname='Arial'>Premium</run>
+              </formatted-text>
+            </format>
+            <format attr='title' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Profitability:nk]' value='Profitability'>
+              <formatted-text>
+                <run fontname='Arial'>Profitability</run>
+              </formatted-text>
+            </format>
+            <format attr='title' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[my:Date:ok]' value='MY(Date)'>
+              <formatted-text>
+                <run fontname='Arial'>MY(Date)</run>
+              </formatted-text>
+            </format>
+            <format attr='title' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Gender:nk]' value='Gender'>
+              <formatted-text>
+                <run fontname='Arial'>Gender</run>
+              </formatted-text>
+            </format>
+            <format attr='title' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]' value='Stakeholder'>
+              <formatted-text>
+                <run fontname='Arial'>Stakeholder</run>
+              </formatted-text>
+            </format>
+            <format attr='title' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Assets under management:nk]' value='Assets under management'>
+              <formatted-text>
+                <run fontname='Arial'>Assets under management</run>
+              </formatted-text>
+            </format>
+            <format attr='title' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:City:nk]' value='City'>
+              <formatted-text>
+                <run fontname='Arial'>City</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{83A68FC3-EC37-447A-BC83-AC302EC8786A}' />
+    </worksheet>
+    <worksheet name='Highest Value Created by Insurer'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Arial' fontsize='9'>Highest Value Created by Insurer</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Finance Sheet (Finance record)' name='federated.1d1ydj41y2xz1y186krr0183ez7w' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1d1ydj41y2xz1y186krr0183ez7w'>
+            <column datatype='string' name='[Assets under management]' role='dimension' type='nominal' />
+            <column caption='Calculation2' datatype='real' name='[Calculation_693554396488847362]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='MAX([Value Created])' />
+            </column>
+            <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Premium 1]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Profitability]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Stakeholder]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Value Created]' role='measure' type='quantitative' />
+            <column-instance column='[Date]' derivation='MY' name='[my:Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Assets under management]' derivation='None' name='[none:Assets under management:nk]' pivot='key' type='nominal' />
+            <column-instance column='[City]' derivation='None' name='[none:City:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Premium 1]' derivation='None' name='[none:Premium 1:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Profitability]' derivation='None' name='[none:Profitability:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Stakeholder]' derivation='None' name='[none:Stakeholder:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_693554396488847362]' derivation='User' name='[usr:Calculation_693554396488847362:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Profitability:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Premium 1:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[my:Date:ok]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Gender:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Assets under management:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:City:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[usr:Calculation_693554396488847362:qk]' value='n#,##0,,.00M;-#,##0,,.00M' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#262d79' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[usr:Calculation_693554396488847362:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontname='Arial' fontsize='18'>&lt;</run>
+                <run bold='true' fontname='Arial' fontsize='18'>[federated.1d1ydj41y2xz1y186krr0183ez7w].[usr:Calculation_693554396488847362:qk]</run>
+                <run bold='true' fontname='Arial' fontsize='18'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+                <format attr='vertical-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{B9CBF09F-73DE-4387-8B3F-2B8FE3B0DB5A}' />
+    </worksheet>
+    <worksheet name='Premiums Over Time'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Arial' fontsize='9'>Premiums Over Time</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Finance Sheet (Finance record)' name='federated.1d1ydj41y2xz1y186krr0183ez7w' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1d1ydj41y2xz1y186krr0183ez7w'>
+            <column datatype='string' name='[Assets under management]' role='dimension' type='nominal' />
+            <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Premium 1]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Profitability]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Stakeholder]' role='dimension' type='nominal' />
+            <column-instance column='[Premium 1]' derivation='Count' name='[cnt:Premium 1:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Date]' derivation='MY' name='[my:Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Assets under management]' derivation='None' name='[none:Assets under management:nk]' pivot='key' type='nominal' />
+            <column-instance column='[City]' derivation='None' name='[none:City:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Premium 1]' derivation='None' name='[none:Premium 1:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Profitability]' derivation='None' name='[none:Profitability:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Stakeholder]' derivation='None' name='[none:Stakeholder:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Date]' derivation='Year' name='[yr:Date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1d1ydj41y2xz1y186krr0183ez7w].[yr:Date:ok]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1d1ydj41y2xz1y186krr0183ez7w].[cnt:Premium 1:qk]' shelf='columns' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Profitability:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Premium 1:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[my:Date:ok]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Gender:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Assets under management:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:City:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[cnt:Premium 1:qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[yr:Date:ok]' value='#000000' />
+            <format attr='font-family' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[yr:Date:ok]' value='Arial' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#262d79' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Premium 1:nk]' />
+              <text column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[cnt:Premium 1:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontname='Arial' fontsize='10'>&lt;</run>
+                <run bold='true' fontname='Arial' fontsize='10'>[federated.1d1ydj41y2xz1y186krr0183ez7w].[cnt:Premium 1:qk]</run>
+                <run bold='true' fontname='Arial' fontsize='10'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1d1ydj41y2xz1y186krr0183ez7w].[cnt:Premium 1:qk]</rows>
+        <cols>[federated.1d1ydj41y2xz1y186krr0183ez7w].[yr:Date:ok]</cols>
+      </table>
+      <simple-id uuid='{D476833E-74C5-4A75-89C9-151EC5D18056}' />
+    </worksheet>
+    <worksheet name='Profitability by City and Tenure'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Arial' fontsize='9'>Profitability by City and Tenure</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Finance Sheet (Finance record)' name='federated.1d1ydj41y2xz1y186krr0183ez7w' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1d1ydj41y2xz1y186krr0183ez7w'>
+            <column datatype='string' name='[Assets under management]' role='dimension' type='nominal' />
+            <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Policy tenuer]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Premium 1]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Profitability]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Stakeholder]' role='dimension' type='nominal' />
+            <column-instance column='[Profitability]' derivation='Count' name='[cnt:Profitability:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Date]' derivation='MY' name='[my:Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Assets under management]' derivation='None' name='[none:Assets under management:nk]' pivot='key' type='nominal' />
+            <column-instance column='[City]' derivation='None' name='[none:City:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Policy tenuer]' derivation='None' name='[none:Policy tenuer:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Premium 1]' derivation='None' name='[none:Premium 1:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Profitability]' derivation='None' name='[none:Profitability:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Stakeholder]' derivation='None' name='[none:Stakeholder:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Profitability:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Premium 1:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[my:Date:ok]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Gender:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Assets under management:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:City:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <encoding attr='size-bar' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[cnt:Profitability:qk]' field-type='quantitative' max-size='1' min-size='0.005' type='centersize' />
+            <encoding attr='color' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[cnt:Profitability:qk]' palette='blue_10_0' type='interpolated' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#262d79' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Square' />
+            <encodings>
+              <color column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[cnt:Profitability:qk]' />
+              <text column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[cnt:Profitability:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-line-first' value='true' />
+                <format attr='mark-labels-line-last' value='true' />
+                <format attr='mark-labels-range-min' value='true' />
+                <format attr='mark-labels-range-max' value='true' />
+                <format attr='mark-labels-mode' value='all' />
+                <format attr='mark-labels-range-scope' value='pane' />
+                <format attr='mark-labels-range-field' value='' />
+                <format attr='has-stroke' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:City:nk]</rows>
+        <cols>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Policy tenuer:nk]</cols>
+      </table>
+      <simple-id uuid='{715B98BF-E6A1-4AB4-94C5-B2F2C5540D74}' />
+    </worksheet>
+    <worksheet name='Shareholding Distributtion'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Arial' fontsize='9'>Shareholding Distributtion</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Finance Sheet (Finance record)' name='federated.1d1ydj41y2xz1y186krr0183ez7w' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1d1ydj41y2xz1y186krr0183ez7w'>
+            <column datatype='string' name='[Assets under management]' role='dimension' type='nominal' />
+            <column caption='_Zero' datatype='integer' name='[Calculation_1224416202199142400]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='0' />
+            </column>
+            <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Premium 1]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Profitability]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Sahreholding pattern]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Stakeholder]' role='dimension' type='nominal' />
+            <column-instance column='[Stakeholder]' derivation='Count' name='[cnt:Stakeholder:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Date]' derivation='MY' name='[my:Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Assets under management]' derivation='None' name='[none:Assets under management:nk]' pivot='key' type='nominal' />
+            <column-instance column='[City]' derivation='None' name='[none:City:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Premium 1]' derivation='None' name='[none:Premium 1:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Profitability]' derivation='None' name='[none:Profitability:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sahreholding pattern]' derivation='None' name='[none:Sahreholding pattern:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Stakeholder]' derivation='None' name='[none:Stakeholder:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Stakeholder]' derivation='Count' name='[pcto:cnt:Stakeholder:qk]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Rows' type='PctTotal' />
+            </column-instance>
+            <column-instance column='[Calculation_1224416202199142400]' derivation='Sum' name='[sum:Calculation_1224416202199142400:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Profitability:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Premium 1:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[my:Date:ok]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Gender:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Assets under management:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:City:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='1' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Calculation_1224416202199142400:qk]' field-type='quantitative' fold='true' scope='rows' type='space' />
+            <format attr='display' class='0' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Calculation_1224416202199142400:qk]' scope='rows' value='false' />
+            <format attr='display' class='1' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Calculation_1224416202199142400:qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[pcto:cnt:Stakeholder:qk]' value='p0.0%' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='border-width' data-class='total' scope='cols' value='0' />
+            <format attr='border-style' data-class='total' scope='cols' value='none' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-width' data-class='total' scope='cols' value='0' />
+            <format attr='border-style' data-class='total' scope='cols' value='none' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#262d79' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Calculation_1224416202199142400:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Sahreholding pattern:nk]' />
+              <wedge-size column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[cnt:Stakeholder:qk]' />
+              <text column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[pcto:cnt:Stakeholder:qk]' />
+              <text column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Sahreholding pattern:nk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontname='Arial' fontsize='10'>&lt;</run>
+                <run bold='true' fontname='Arial' fontsize='10'>[federated.1d1ydj41y2xz1y186krr0183ez7w].[pcto:cnt:Stakeholder:qk]</run>
+                <run bold='true' fontname='Arial' fontsize='10'>&gt;</run>
+                <run bold='true' fontname='Arial' fontsize='10'>Æ&#10;</run>
+                <run bold='true' fontname='Arial' fontsize='10'><![CDATA[<[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Sahreholding pattern:nk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='2.5966851711273193' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#75a1c7' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Calculation_1224416202199142400:qk]' y-index='1'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='2' />
+                <format attr='mark-color' value='#ffffff' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Calculation_1224416202199142400:qk] + [federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Calculation_1224416202199142400:qk])</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{218EF400-1545-4108-9FD6-855D28A23E82}' />
+    </worksheet>
+    <worksheet name='Total Premium'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Arial' fontsize='9'>Total Premium</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Finance Sheet (Finance record)' name='federated.1d1ydj41y2xz1y186krr0183ez7w' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1d1ydj41y2xz1y186krr0183ez7w'>
+            <column datatype='string' name='[Assets under management]' role='dimension' type='nominal' />
+            <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Premium 1]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Profitability]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Stakeholder]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Value Created]' role='measure' type='quantitative' />
+            <column-instance column='[Date]' derivation='MY' name='[my:Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Assets under management]' derivation='None' name='[none:Assets under management:nk]' pivot='key' type='nominal' />
+            <column-instance column='[City]' derivation='None' name='[none:City:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Premium 1]' derivation='None' name='[none:Premium 1:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Profitability]' derivation='None' name='[none:Profitability:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Stakeholder]' derivation='None' name='[none:Stakeholder:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Value Created]' derivation='Sum' name='[sum:Value Created:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Profitability:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Premium 1:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[my:Date:ok]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Gender:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Assets under management:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:City:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Value Created:qk]' value='n#,##0,,,.0B;-#,##0,,,.0B' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#262d79' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Value Created:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontname='Arial' fontsize='18'>&lt;</run>
+                <run bold='true' fontname='Arial' fontsize='18'>[federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Value Created:qk]</run>
+                <run bold='true' fontname='Arial' fontsize='18'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='vertical-align' value='center' />
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{E22E409F-CE51-4D87-BD91-E3BF8327CD3E}' />
+    </worksheet>
+    <worksheet name='Value Created by Insurers'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Arial' fontsize='10'>Value Created by Insurers</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Finance Sheet (Finance record)' name='federated.1d1ydj41y2xz1y186krr0183ez7w' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1d1ydj41y2xz1y186krr0183ez7w'>
+            <column datatype='string' name='[Assets under management]' role='dimension' type='nominal' />
+            <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Insurer]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Premium 1]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Profitability]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Stakeholder]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Value Created]' role='measure' type='quantitative' />
+            <column-instance column='[Date]' derivation='MY' name='[my:Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Assets under management]' derivation='None' name='[none:Assets under management:nk]' pivot='key' type='nominal' />
+            <column-instance column='[City]' derivation='None' name='[none:City:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Insurer]' derivation='None' name='[none:Insurer:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Premium 1]' derivation='None' name='[none:Premium 1:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Profitability]' derivation='None' name='[none:Profitability:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Stakeholder]' derivation='None' name='[none:Stakeholder:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Value Created]' derivation='Sum' name='[sum:Value Created:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Insurer:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Value Created:qk]' shelf='columns' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Profitability:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Premium 1:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[my:Date:ok]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Gender:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Assets under management:nk]</column>
+            <column>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:City:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Value Created:qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Value Created:qk]' value='n#,##0,,,.00B;-#,##0,,,.00B' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='font-family' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Insurer:nk]' value='Arial' />
+            <format attr='color' field='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Insurer:nk]' value='#000000' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#262d79' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Insurer:nk]' />
+              <text column='[federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Value Created:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1d1ydj41y2xz1y186krr0183ez7w].[sum:Value Created:qk]</rows>
+        <cols>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Insurer:nk]</cols>
+      </table>
+      <simple-id uuid='{EE6AAEAC-8E99-439D-9FBC-25891B54D58B}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Stakeholder Insights and Performance Dashboard '>
+      <style />
+      <size sizing-mode='automatic' />
+      <datasources>
+        <datasource caption='Finance Sheet (Finance record)' name='federated.1d1ydj41y2xz1y186krr0183ez7w' />
+      </datasources>
+      <datasource-dependencies datasource='federated.1d1ydj41y2xz1y186krr0183ez7w'>
+        <column datatype='string' name='[Assets under management]' role='dimension' type='nominal' />
+        <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+        <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+        <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+        <column datatype='string' name='[Premium 1]' role='dimension' type='nominal' />
+        <column datatype='string' name='[Profitability]' role='dimension' type='nominal' />
+        <column datatype='string' name='[Stakeholder]' role='dimension' type='nominal' />
+        <column-instance column='[Date]' derivation='MY' name='[my:Date:ok]' pivot='key' type='ordinal' />
+        <column-instance column='[Assets under management]' derivation='None' name='[none:Assets under management:nk]' pivot='key' type='nominal' />
+        <column-instance column='[City]' derivation='None' name='[none:City:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Premium 1]' derivation='None' name='[none:Premium 1:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Profitability]' derivation='None' name='[none:Profitability:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Stakeholder]' derivation='None' name='[none:Stakeholder:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='53' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98736' id='48' param='vert' type-v2='layout-flow' w='99286' x='357' y='632'>
+            <zone fixed-size='103' h='8452' id='49' is-fixed='true' param='horz' type-v2='layout-flow' w='98662' x='669' y='1185'>
+              <zone fixed-size='190' h='8136' id='51' is-fixed='true' is-scaled='1' param='D:/Sanika/Data Analysis Project/Picture1.jpg' type-v2='bitmap' w='8467' x='758' y='1343'>
+                <zone-style>
+                  <format attr='border-color' value='#262d79' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='3' />
+                  <format attr='margin' value='0' />
+                  <format attr='background-color' value='#ffffff' />
+                </zone-style>
+              </zone>
+              <zone forceUpdate='true' h='8136' id='50' type-v2='text' w='81060' x='9225' y='1343'>
+                <formatted-text>
+                  <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Arial' fontsize='22'>Stakeholder Insights and Performance Dashboard </run>
+                </formatted-text>
+                <zone-style>
+                  <format attr='border-color' value='#262d79' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='2' />
+                  <format attr='margin' value='2' />
+                  <format attr='background-color' value='#262d79' />
+                </zone-style>
+              </zone>
+              <zone fixed-size='201' h='8136' id='52' is-fixed='true' type-v2='dashboard-object' w='8957' x='90285' y='1343'>
+                <button action='' button-click-action-metadata='pdf' button-type='text'>
+                  <export-button-action>tabdoc:abstract-dashboard-button-export-wrapper dashboard-button-export-type=&quot;pdf&quot; dashboarddoc-id=&quot;{F98920FB-1DDB-40F8-9F18-A3380AB989B8}&quot;</export-button-action>
+                  <button-visual-state>
+                    <button-caption-font-style fontcolor='#ffffff' fontname='Tableau Bold' fontsize='12' />
+                    <format attr='background-color' value='#262d79' />
+                  </button-visual-state>
+                </button>
+                <zone-style>
+                  <format attr='border-color' value='#ffffff' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='1' />
+                  <format attr='margin' value='0' />
+                  <format attr='padding-left' value='2' />
+                </zone-style>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='2' />
+              </zone-style>
+            </zone>
+            <zone fixed-size='138' h='11216' id='3' is-fixed='true' layout-strategy-id='distribute-evenly' param='horz' type-v2='layout-flow' w='98662' x='669' y='9637'>
+              <zone h='10900' id='4' name='Total Premium' w='24643' x='758' y='9795'>
+                <layout-cache cell-count-h='1' non-cell-size-h='36' type-h='cell' type-w='cell' />
+                <zone-style>
+                  <format attr='border-color' value='#262d79' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='2' />
+                  <format attr='margin' value='0' />
+                  <format attr='margin-top' value='4' />
+                  <format attr='margin-right' value='4' />
+                  <format attr='margin-bottom' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='10900' id='5' name='Average Age of Stakeholders' w='24644' x='25401' y='9795'>
+                <layout-cache cell-count-h='1' non-cell-size-h='36' type-h='cell' type-w='cell' />
+                <zone-style>
+                  <format attr='border-color' value='#262d79' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='2' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='10900' id='6' name='Equity Value Created' w='24598' x='50045' y='9795'>
+                <layout-cache cell-count-h='1' non-cell-size-h='36' type-h='cell' type-w='cell' />
+                <zone-style>
+                  <format attr='border-color' value='#262d79' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='2' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='10900' id='7' name='Highest Value Created by Insurer' w='24599' x='74643' y='9795'>
+                <layout-cache cell-count-h='1' non-cell-size-h='36' type-h='cell' type-w='cell' />
+                <zone-style>
+                  <format attr='border-color' value='#262d79' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='2' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='2' />
+              </zone-style>
+            </zone>
+            <zone h='77962' id='47' param='horz' type-v2='layout-flow' w='98662' x='669' y='20853'>
+              <zone fixed-size='190' h='77962' id='33' is-fixed='true' layout-strategy-id='distribute-evenly' param='vert' type-v2='layout-flow' w='8645' x='669' y='20853'>
+                <zone h='9716' id='34' name='Filter' w='8200' x='891' y='21248'>
+                  <layout-cache fixed-size-h='83' fixed-size-w='180' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='2' />
+                  </zone-style>
+                </zone>
+                <zone h='9636' id='39' mode='checkdropdown' name='Filter' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Profitability:nk]' type-v2='filter' w='8200' x='891' y='30964'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='9637' id='40' mode='checkdropdown' name='Filter' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Premium 1:nk]' type-v2='filter' w='8200' x='891' y='40600'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='9637' id='41' mode='checkdropdown' name='Filter' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[my:Date:ok]' type-v2='filter' w='8200' x='891' y='50237'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='9636' id='42' mode='checkdropdown' name='Filter' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Gender:nk]' type-v2='filter' w='8200' x='891' y='59874'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='9637' id='43' mode='checkdropdown' name='Filter' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]' type-v2='filter' w='8200' x='891' y='69510'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='9637' id='44' mode='checkdropdown' name='Filter' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Assets under management:nk]' type-v2='filter' w='8200' x='891' y='79147'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='9636' id='45' mode='checkdropdown' name='Filter' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:City:nk]' type-v2='filter' w='8200' x='891' y='88784'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone-style>
+                  <format attr='border-color' value='#262d79' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='3' />
+                  <format attr='margin' value='2' />
+                </zone-style>
+              </zone>
+              <zone h='77962' id='46' layout-strategy-id='distribute-evenly' param='vert' type-v2='layout-flow' w='90017' x='9314' y='20853'>
+                <zone h='25750' id='8' layout-strategy-id='distribute-evenly' param='horz' type-v2='layout-flow' w='89572' x='9537' y='21248'>
+                  <zone h='25750' id='9' name='Value Created by Insurers' w='44786' x='9537' y='21248'>
+                    <layout-cache cell-count-w='6' minheight='178' type-h='scalable' type-w='cell' />
+                    <zone-style>
+                      <format attr='border-color' value='#262d79' />
+                      <format attr='border-style' value='solid' />
+                      <format attr='border-width' value='2' />
+                      <format attr='margin' value='2' />
+                    </zone-style>
+                  </zone>
+                  <zone h='25750' id='10' name='Premiums Over Time' w='44786' x='54323' y='21248'>
+                    <layout-cache cell-count-w='11' minheight='181' type-h='scalable' type-w='cell' />
+                    <zone-style>
+                      <format attr='border-color' value='#262d79' />
+                      <format attr='border-style' value='solid' />
+                      <format attr='border-width' value='2' />
+                      <format attr='margin' value='2' />
+                    </zone-style>
+                  </zone>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='25751' id='23' layout-strategy-id='distribute-evenly' param='horz' type-v2='layout-flow' w='89572' x='9537' y='46998'>
+                  <zone h='25751' id='24' name='Profitability by City and Tenure' w='44786' x='9537' y='46998'>
+                    <layout-cache cell-count-h='9' cell-count-w='4' non-cell-size-h='76' non-cell-size-w='121' type-h='cell' type-w='cell' />
+                    <zone-style>
+                      <format attr='border-color' value='#262d79' />
+                      <format attr='border-style' value='solid' />
+                      <format attr='border-width' value='2' />
+                      <format attr='margin' value='2' />
+                      <format attr='background-color' value='#162ed7' />
+                    </zone-style>
+                  </zone>
+                  <zone h='25751' id='30' name='Assets under Management by Stakeholders' w='44786' x='54323' y='46998'>
+                    <layout-cache cell-count-w='7' minheight='161' type-h='scalable' type-w='cell' />
+                    <zone-style>
+                      <format attr='border-color' value='#262d79' />
+                      <format attr='border-style' value='solid' />
+                      <format attr='border-width' value='2' />
+                      <format attr='margin' value='2' />
+                    </zone-style>
+                  </zone>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='25671' id='13' layout-strategy-id='distribute-evenly' param='horz' type-v2='layout-flow' w='89572' x='9537' y='72749'>
+                  <zone h='25671' id='14' name='Shareholding Distributtion' w='44786' x='9537' y='72749'>
+                    <layout-cache cell-count-w='1' minheight='137' non-cell-size-w='1' type-h='scalable' type-w='cell' />
+                    <zone-style>
+                      <format attr='border-color' value='#262d79' />
+                      <format attr='border-style' value='solid' />
+                      <format attr='border-width' value='2' />
+                      <format attr='margin' value='2' />
+                    </zone-style>
+                  </zone>
+                  <zone h='25671' id='20' name='Cost Ratio vs. Profitability' w='44786' x='54323' y='72749'>
+                    <layout-cache cell-count-w='5' minheight='196' type-h='scalable' type-w='cell' />
+                    <zone-style>
+                      <format attr='border-color' value='#262d79' />
+                      <format attr='border-style' value='solid' />
+                      <format attr='border-width' value='2' />
+                      <format attr='margin' value='2' />
+                    </zone-style>
+                  </zone>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='0' />
+                  </zone-style>
+                </zone>
+                <zone-style>
+                  <format attr='border-color' value='#262d79' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='3' />
+                  <format attr='margin' value='2' />
+                </zone-style>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='0' />
+              </zone-style>
+            </zone>
+            <zone-style>
+              <format attr='border-color' value='#262d79' />
+              <format attr='border-style' value='solid' />
+              <format attr='border-width' value='3' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='2300' minheight='2300' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='75' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98736' id='74' param='vert' type-v2='layout-flow' w='99286' x='357' y='632'>
+                <zone fixed-size='59' h='8136' id='51' is-fixed='true' is-scaled='1' param='D:/Sanika/Data Analysis Project/Picture1.jpg' type-v2='bitmap' w='8467' x='758' y='1343'>
+                  <zone-style>
+                    <format attr='border-color' value='#262d79' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='3' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='8136' id='50' type-v2='text' w='81060' x='9225' y='1343'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Arial' fontsize='22'>Stakeholder Insights and Performance Dashboard </run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#262d79' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='2' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#262d79' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='201' h='8136' id='52' type-v2='dashboard-object' w='8957' x='90285' y='1343'>
+                  <button action='' button-click-action-metadata='pdf' button-type='text'>
+                    <export-button-action>tabdoc:abstract-dashboard-button-export-wrapper dashboard-button-export-type=&quot;pdf&quot; dashboarddoc-id=&quot;{F98920FB-1DDB-40F8-9F18-A3380AB989B8}&quot;</export-button-action>
+                    <button-visual-state>
+                      <button-caption-font-style fontcolor='#ffffff' fontname='Tableau Bold' fontsize='12' />
+                      <format attr='background-color' value='#262d79' />
+                    </button-visual-state>
+                  </button>
+                  <zone-style>
+                    <format attr='border-color' value='#ffffff' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='76' h='10900' id='4' is-fixed='true' name='Total Premium' w='24643' x='758' y='9795'>
+                  <layout-cache cell-count-h='1' non-cell-size-h='36' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#262d79' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='2' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='76' h='10900' id='5' is-fixed='true' name='Average Age of Stakeholders' w='24644' x='25401' y='9795'>
+                  <layout-cache cell-count-h='1' non-cell-size-h='36' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#262d79' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='2' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='76' h='10900' id='6' is-fixed='true' name='Equity Value Created' w='24598' x='50045' y='9795'>
+                  <layout-cache cell-count-h='1' non-cell-size-h='36' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#262d79' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='2' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='76' h='10900' id='7' is-fixed='true' name='Highest Value Created by Insurer' w='24599' x='74643' y='9795'>
+                  <layout-cache cell-count-h='1' non-cell-size-h='36' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#262d79' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='2' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='9636' id='39' mode='checkdropdown' name='Filter' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Profitability:nk]' type-v2='filter' w='8200' x='891' y='30964'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='9637' id='40' mode='checkdropdown' name='Filter' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Premium 1:nk]' type-v2='filter' w='8200' x='891' y='40600'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='9637' id='41' mode='checkdropdown' name='Filter' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[my:Date:ok]' type-v2='filter' w='8200' x='891' y='50237'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='9636' id='42' mode='checkdropdown' name='Filter' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Gender:nk]' type-v2='filter' w='8200' x='891' y='59874'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='9637' id='43' mode='checkdropdown' name='Filter' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]' type-v2='filter' w='8200' x='891' y='69510'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='9637' id='44' mode='checkdropdown' name='Filter' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Assets under management:nk]' type-v2='filter' w='8200' x='891' y='79147'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='9636' id='45' mode='checkdropdown' name='Filter' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:City:nk]' type-v2='filter' w='8200' x='891' y='88784'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='74' h='9716' id='34' is-fixed='true' name='Filter' w='8200' x='891' y='21248'>
+                  <layout-cache fixed-size-h='83' fixed-size-w='180' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='198' h='25750' id='9' is-fixed='true' name='Value Created by Insurers' w='44786' x='9537' y='21248'>
+                  <layout-cache cell-count-w='6' minheight='178' type-h='scalable' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#262d79' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='2' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='198' h='25750' id='10' is-fixed='true' name='Premiums Over Time' w='44786' x='54323' y='21248'>
+                  <layout-cache cell-count-w='11' minheight='181' type-h='scalable' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#262d79' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='2' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='198' h='25751' id='24' is-fixed='true' name='Profitability by City and Tenure' w='44786' x='9537' y='46998'>
+                  <layout-cache cell-count-h='9' cell-count-w='4' non-cell-size-h='76' non-cell-size-w='121' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#262d79' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='2' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#162ed7' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='198' h='25751' id='30' is-fixed='true' name='Assets under Management by Stakeholders' w='44786' x='54323' y='46998'>
+                  <layout-cache cell-count-w='7' minheight='161' type-h='scalable' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#262d79' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='2' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='197' h='25671' id='14' is-fixed='true' name='Shareholding Distributtion' w='44786' x='9537' y='72749'>
+                  <layout-cache cell-count-w='1' minheight='137' non-cell-size-w='1' type-h='scalable' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#262d79' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='2' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='197' h='25671' id='20' is-fixed='true' name='Cost Ratio vs. Profitability' w='44786' x='54323' y='72749'>
+                  <layout-cache cell-count-w='5' minheight='196' type-h='scalable' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#262d79' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='2' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{F98920FB-1DDB-40F8-9F18-A3380AB989B8}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.5' source-height='44'>
+    <window class='dashboard' maximized='true' name='Stakeholder Insights and Performance Dashboard '>
+      <viewpoints>
+        <viewpoint name='Assets under Management by Stakeholders'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Assets under management:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+        <viewpoint name='Average Age of Stakeholders'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Cost Ratio vs. Profitability'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Cost ratio:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+        <viewpoint name='Equity Value Created'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Filter' />
+        <viewpoint name='Highest Value Created by Insurer'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Premiums Over Time'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Premium 1:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+        <viewpoint name='Profitability by City and Tenure'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Shareholding Distributtion'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Sahreholding pattern:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+        <viewpoint name='Total Premium'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Value Created by Insurers'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Insurer:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{EDAA9CFA-5746-4EB5-960A-1857AE76B914}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Assets under Management by Stakeholders'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Assets under management:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Assets under management:nk]</field>
+            <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{9F5AD13A-A99B-4C26-8A2B-40B76D458A55}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Average Age of Stakeholders'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{F1E43158-CE20-43FB-B7E3-E8A601BAF5F6}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Cost Ratio vs. Profitability'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Cost ratio:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Cost ratio:nk]</field>
+            <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Profitability:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{C0C16673-A665-40DB-8B58-E73F79F611B0}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Equity Value Created'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{6E714CD6-B74B-4A33-9DBC-9E055F15428F}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Filter'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='checkdropdown' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Profitability:nk]' type='filter' />
+            <card mode='checkdropdown' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Premium 1:nk]' type='filter' />
+            <card mode='checkdropdown' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[my:Date:ok]' type='filter' />
+            <card mode='checkdropdown' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Gender:nk]' type='filter' />
+            <card mode='checkdropdown' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]' type='filter' />
+            <card mode='checkdropdown' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Assets under management:nk]' type='filter' />
+            <card mode='checkdropdown' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:City:nk]' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[my:Date:ok]</field>
+            <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Assets under management:nk]</field>
+            <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:City:nk]</field>
+            <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Gender:nk]</field>
+            <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Premium 1:nk]</field>
+            <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Profitability:nk]</field>
+            <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{86144A72-9804-44A7-80D2-91E72529D302}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Highest Value Created by Insurer'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{D8EFDBE8-CD7B-440B-BDCE-95C78757BCE1}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Premiums Over Time'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Premium 1:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Premium 1:nk]</field>
+            <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[yr:Date:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{1C844FBD-B15B-43A4-A2C2-7C5E5B630BD4}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Profitability by City and Tenure'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[cnt:Profitability:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[cnt:Profitability:qk]</field>
+            <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:City:nk]</field>
+            <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Policy tenuer:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{428E0929-E6AB-4822-8D5D-BC17DA6E9C1E}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Shareholding Distributtion'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Sahreholding pattern:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Sahreholding pattern:nk]</field>
+            <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Stakeholder:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{E609034E-BCA6-4170-AF10-EB75B467BE10}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Total Premium'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{4D688045-E189-4726-AA35-13BBBAB222BF}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Value Created by Insurers'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Insurer:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1d1ydj41y2xz1y186krr0183ez7w].[none:Insurer:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{D31FEDA8-1564-48C4-8C83-CFB79930F0E1}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Stakeholder Insights and Performance Dashboard ' width='192'>
+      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
+      /x/yjSSTbCd9HgAAAABJRU5ErkJggg==
+    </thumbnail>
+  </thumbnails>
+</workbook>

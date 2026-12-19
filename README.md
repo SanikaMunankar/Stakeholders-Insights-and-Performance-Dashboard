@@ -15,6 +15,10 @@ The project focuses on analysing stakeholder information, insurance performance,
 - **Stakeholder Insights:** Shareholding distribution and assets under management.
 - **Cost Analysis:** Comparison of cost ratios and profitability.
 
+## Dashboard Preview
+
+![Stakeholder Insights and Performance Dashboard](screenshots/dashboard.png)
+
 ## Filters and Interactivity
 
 - City

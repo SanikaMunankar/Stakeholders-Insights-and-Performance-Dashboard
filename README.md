@@ -17,7 +17,7 @@ The project focuses on analysing stakeholder information, insurance performance,
 
 ## Dashboard Preview
 
-![Stakeholder Insights and Performance Dashboard](screenshots/dashboard.png)
+![Stakeholder Insights and Performance Dashboard](screenshot/dashboard.png)
 
 ## Filters and Interactivity
 
